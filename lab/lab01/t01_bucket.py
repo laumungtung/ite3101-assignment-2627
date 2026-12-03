@@ -1,6 +1,6 @@
 import os
 
-from google.cloud import exceptions, storage
+from google.cloud import exceptions, storage 
 from google.oauth2 import service_account
 
 key_file_path = os.path.abspath(os.path.join(
